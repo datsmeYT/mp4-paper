@@ -52,5 +52,5 @@ Edit `config.json` inside the widget folder to customize behavior:
 
 ## Notes & Tips
 
-* **Desktop Icons:** Because Übersicht renders on the desktop icon window layer (`kCGDesktopIconWindowLevel`), full-opacity wallpapers will cover Finder desktop icons. Use the **opacity setting** to dim the video and have a still image as your REAL mac wallpaper to not break the effect (note: for best results use a wallpaper without any effects or a plain color wallpaper), or hide desktop icons via Terminal (`defaults write com.apple.finder CreateDesktop false && killall Finder`).
+* **Desktop Icons & Background Blending:** Because Übersicht renders on the desktop icon window layer (`kCGDesktopIconWindowLevel`), full-opacity wallpapers will cover Finder desktop icons. Use the opacity setting to dim the video and set a still image (or a solid color) as your real macOS wallpaper underneath so it doesn't break the effect—or hide desktop icons completely via Terminal (`defaults write com.apple.finder CreateDesktop false && killall Finder`).
 * **Video Format:** Standard **H.264 `.mp4`** files offer the best compatibility and lowest CPU/GPU usage in macOS WebKit.
