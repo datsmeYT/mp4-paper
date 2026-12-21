@@ -1,6 +1,6 @@
 # mp4-paper
 
-A lightweight, seamless looping `.mp4` live wallpaper widget for [Übersicht](https://tracesof.net).
+A lightweight, seamless looping `.mp4` live wallpaper engine for [Übersicht](https://tracesof.net).
 
 ![mp4-paper screenshot](screenshot.png)
 
