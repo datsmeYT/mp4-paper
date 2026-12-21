@@ -1,0 +1,8 @@
+{
+  "videoFile": "wall.mp4",
+  "crossfadeSeconds": 0.25,
+  "loopOffsetSeconds": 0.0,
+  "playbackRate": 1.0,
+  "opacity": 0.45,
+  "showSlider": true
+}
