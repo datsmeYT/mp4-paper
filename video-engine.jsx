@@ -1,7 +1,7 @@
 import config from "./config.json";
 
 const FOLDER_NAME = "mp4-paper";
-const VIDEO_PATH = `${FOLDER_NAME}/${config.videoFile || "wallpaper.mp4"}`;
+const VIDEO_PATH = `${FOLDER_NAME}/${config.videoFile || "wall.mp4"}`;
 const CROSSFADE = Number(config.crossfadeSeconds ?? 0.25);
 const LOOP_OFFSET = Number(config.loopOffsetSeconds ?? 0);
 const PLAYBACK_RATE = Number(config.playbackRate ?? 1.0);
