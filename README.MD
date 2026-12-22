@@ -30,7 +30,7 @@ Edit `config.json` inside the widget folder to customize behavior:
 
 ```json
 {
-  "videoFile": "wallpaper.mp4",
+  "videoFile": "wall.mp4",
   "crossfadeSeconds": 0.25,
   "loopOffsetSeconds": 0.0,
   "playbackRate": 1.0,
